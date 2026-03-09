@@ -1,0 +1,9 @@
+{
+  "hosting": [
+    {
+      "target": "bundle",
+      "public": "bundle",
+      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+    }
+  ]
+}
